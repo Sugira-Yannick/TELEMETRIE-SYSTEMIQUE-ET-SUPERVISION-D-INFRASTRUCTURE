@@ -1,22 +1,21 @@
-﻿# Module Académique : Télémétrie Systémique et Supervision d'Infrastructure
+# Télémétrie et supervision d'infrastructure
 
-## Vue d'ensemble
-Ressource avancee sur la supervision, la telemetrie, l'observabilite et le pilotage d'infrastructure.
+Collecter, corréler et exploiter les signaux d'une infrastructure pour détecter les pannes avant les utilisateurs.
 
-## Positionnement
-- Categorie : Repository technique
-- Role : ressource publiee dans l'ecosysteme Github-Nouveau-Modele, avec une structure HTML harmonisee.
-- Publication cible : [https://sugira-yannick.github.io/TELEMETRIE-SYSTEMIQUE-ET-SUPERVISION-D-INFRASTRUCTURE](https://sugira-yannick.github.io/TELEMETRIE-SYSTEMIQUE-ET-SUPERVISION-D-INFRASTRUCTURE)
+**Lire le cours :** https://sugira-yannick.github.io/TELEMETRIE-SYSTEMIQUE-ET-SUPERVISION-D-INFRASTRUCTURE/
 
-## Contenu
-- Structure : 1 fichier(s) HTML au niveau du repository.
-- Point d'entree principal : index.html quand il est present.
-- Objectif : proposer un contenu lisible, utile et professionnel pour la pedagogie, la reference technique et la valorisation du parcours.
+## Au programme
 
-## Utilisation
-1. Ouvrir la version publiee via GitHub Pages.
-2. Parcourir les sections HTML selon le besoin : apprentissage, revision, demonstration ou consultation rapide.
-3. Revenir au portail principal pour naviguer vers les autres repositories.
+- SNMP : requêtes Get / GetBulk et traps
+- Syslog et centralisation des journaux
+- NetFlow et sFlow pour l'analyse de flux
+- États SOFT / HARD, bagotage, dépendances parent / enfant
+- Centreon : seuils, tableaux de bord, KPI
 
-## Intention
-Ce repository fait partie d'un ensemble plus large consacre a l'administration systeme et reseau, a la securite, au cloud hybride et aux pratiques DevOps. Le but est de construire une presence web claire, coherente et credible pour des usages pedagogiques, techniques et recrutement.
+## Organisation
+
+Chaque module suit le même fil : une analogie pour poser le modèle mental, l'architecture, les mécanismes internes pas à pas, les protocoles et outils, les erreurs de raisonnement courantes, la façon d'aborder un incident, puis une synthèse à retenir et des pistes pour aller plus loin.
+
+## Licence
+
+Contenu sous licence [CC BY-NC-SA 4.0](LICENSE) : réutilisation libre en citant la source, sans usage commercial, et partage dans les mêmes conditions.
