@@ -1,3 +1,5 @@
+![Télémétrie et supervision d'infrastructure](https://repository-images.githubusercontent.com/1198484656/39f99e3d-950f-41e9-ba1f-600392bd8cdd)
+
 # Télémétrie et supervision d'infrastructure
 
 Collecter, corréler et exploiter les signaux d'une infrastructure pour détecter les pannes avant les utilisateurs.
